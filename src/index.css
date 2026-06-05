@@ -1,0 +1,408 @@
+/* Syne Font */
+@import url("https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,100..1000;1,9..40,100..1000&family=Syne:wght@400..800&display=swap");
+
+@import "tailwindcss";
+
+/* Dark Mode */
+@custom-variant dark (&:where(.dark, .dark *));
+
+.dark {
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+.logo .logo-text {
+  background: linear-gradient(
+    135deg,
+    rgb(99, 102, 241),
+    rgb(139, 92, 246),
+    rgb(167, 139, 250)
+  );
+
+  /* -webkit-background-clip: text; */
+  /* -webkit-text-fill-color: transparent; */
+}
+
+.logo .logo-dot {
+  background: linear-gradient(
+    135deg,
+    rgb(99, 102, 241),
+    rgb(139, 92, 246),
+    rgb(167, 139, 250)
+  );
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.navbar .nav-ul .nav-btn {
+  background: linear-gradient(135deg, #6366f1, #8b5cf6, #6366f1);
+  border: none;
+  font-family: "DM Sans", sans-serif;
+  cursor: pointer;
+}
+
+.navbar .nav-ul .nav-btn:hover {
+  transform: scale(1.1) !important;
+  box-shadow: 0 8px 20px rgba(139, 92, 246, 0.4);
+}
+
+.navbar .nav-ul .nav-link {
+  font-family: "DM Sans", sans-serif;
+  font-size: clamp(0.5rem, 2vw, 1rem);
+  color: rgba(255, 255, 255, 0.35);
+  letter-spacing: 0.14em;
+}
+
+/* Hover Effect Navbar */
+.navbar .nav-ul .nav-link {
+  position: relative;
+  display: inline-block;
+}
+
+.navbar .nav-ul .nav-link::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -4px;
+  width: 0;
+  height: 2px;
+  background: #8b5cf6;
+  transition: width 0.3s ease;
+}
+
+.navbar .nav-ul .nav-link:hover::after {
+  width: 100%;
+}
+
+/* Hero-section */
+.Hero-section {
+  background: rgb(3, 3, 9);
+  /* min-height: 100vh; */
+  /* width: 100%; */
+}
+.Hero-section .hero-content .h1 {
+  font-family: "Syne", sans-serif;
+  align-items: center;
+  font-weight: 800;
+  font-size: clamp(3rem, 9vw, 8rem);
+  line-height: 1.01;
+  letter-spacing: -0.04em;
+  color: rgb(255, 255, 255);
+  margin: 0px;
+  translate: none;
+  rotate: none;
+  scale: none;
+  transform: translate(0px, 0px);
+  opacity: 1;
+}
+.Hero-section div h2 {
+  /* font-family: Syne, sans-serif;
+  font-size: clamp(0.7rem, 2vw, 1.12rem);
+  color: rgba(255, 255, 255, 0.35);
+  margin-top: 0.6rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  translate: none;
+  rotate: none;
+  scale: none;
+  transform: translate(0px, 0px);
+  opacity: 1; */
+  font-family: Syne, sans-serif;
+  font-weight: 800;
+  font-size: clamp(2rem, 7vw, 6rem);
+  line-height: 1.01;
+  letter-spacing: -0.04em;
+  margin: 0px;
+  background: linear-gradient(
+      120deg,
+      rgb(99, 102, 241) 0%,
+      rgb(167, 139, 250) 45%,
+      rgb(56, 189, 248) 100%
+    )
+    text;
+  -webkit-text-fill-color: transparent;
+  translate: none;
+  rotate: none;
+  scale: none;
+  transform: translate(0px, 0px);
+  opacity: 1;
+}
+
+.Hero-section p {
+  font-family: "DM Sans", sans-serif;
+  font-size: clamp(0.7rem, 2vw, 1.12rem);
+  color: rgba(255, 255, 255, 0.35);
+  margin-top: 0.6rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  translate: none;
+  rotate: none;
+  scale: none;
+  transform: translate(0px, 0px);
+  opacity: 1;
+}
+
+/* About Section */
+.about-section .about-content h1 {
+  font-family: "Syne", sans-serif;
+  align-items: center;
+  font-weight: 800;
+  font-size: clamp(1rem, 2vw, 4rem);
+  line-height: 1.4;
+  letter-spacing: -0.04em;
+  color: rgb(255, 255, 255);
+  margin: 0px;
+  translate: none;
+  rotate: none;
+  scale: none;
+  transform: translate(0px, 0px);
+  opacity: 1;
+}
+
+.about-section .about-content .span {
+  font-family: "DM Sans", sans-serif;
+  font-weight: 700;
+  font-size: 0.68rem;
+  width: 102px;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: rgb(129, 140, 248);
+  background: rgba(99, 102, 241, 0.1);
+  border: 1px solid rgba(99, 102, 241, 0.25);
+  border-radius: 100px;
+  padding: 0.3rem 1rem;
+}
+
+.about-section .about-content .about-btn {
+  background: linear-gradient(135deg, #6366f1, #8b5cf6, #6366f1);
+  background-size: 200% 200%;
+  border: none;
+  font-family: "DM Sans", sans-serif;
+}
+
+/* try */
+.icon-text {
+  display: flex;
+  gap: 11px;
+  border: solid white 10px;
+  align-items: center;
+}
+.container {
+  display: flex;
+  gap: 1rem;
+}
+
+/* project */
+#projects .project-content .project-h {
+  font-family: "Syne", sans-serif;
+
+  font-weight: 800;
+  font-size: clamp(1rem, 3vw, 3rem);
+  line-height: 1.01;
+  letter-spacing: -0.04em;
+  /* color: rgb(255, 255, 255); */
+  margin: 0px;
+  translate: none;
+  rotate: none;
+  scale: none;
+  transform: translate(0px, 0px);
+  opacity: 1;
+}
+
+#projects .project-content .Project-p {
+  font-family: "DM Sans", sans-serif;
+  font-weight: 500;
+  font-size: clamp(0.7rem, 2vw, 1.12rem);
+  color: rgba(255, 255, 255, 0.35);
+  margin-top: 0.6rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  translate: none;
+  rotate: none;
+  scale: none;
+  transform: translate(0px, 0px);
+  opacity: 1;
+}
+
+/* Skills */
+#skills .skill-content h1 {
+  font-family: "Syne", sans-serif;
+  align-items: center;
+  font-weight: 800;
+  font-size: clamp(1rem, 3vw, 3rem);
+  line-height: 1.01;
+  letter-spacing: -0.04em;
+  color: rgb(255, 255, 255);
+  margin: 0px;
+  translate: none;
+  rotate: none;
+  scale: none;
+  transform: translate(0px, 0px);
+  opacity: 1;
+}
+
+#skills .skill-content .skill-para {
+  font-family: "DM Sans", sans-serif;
+  font-weight: 500;
+  font-size: clamp(0.7rem, 2vw, 1.12rem);
+  color: rgba(255, 255, 255, 0.35);
+  margin-top: 0.6rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  translate: none;
+  rotate: none;
+  scale: none;
+  transform: translate(0px, 0px);
+  opacity: 1;
+}
+
+/* Experience */
+
+.exp-section .experience-content .ex-head .ex-h1 {
+  font-family: "Syne", sans-serif;
+  align-items: center;
+  font-weight: 800;
+  font-size: clamp(1rem, 3vw, 3.5rem);
+  line-height: 1.01;
+  letter-spacing: -0.04em;
+  color: rgb(255, 255, 255);
+}
+
+#experience .exp-about .exper-head h3 {
+  font-family: "Syne", sans-serif;
+  align-items: center;
+  font-weight: 800;
+  font-size: clamp(0.5rem, 3vw, 1.5rem);
+  line-height: 1.01;
+  letter-spacing: -0.04em;
+  color: rgb(255, 255, 255);
+  margin: 0px;
+  translate: none;
+  rotate: none;
+  scale: none;
+  transform: translate(0px, 0px);
+  opacity: 1;
+}
+
+#experience .exp-about .exper-head p {
+  font-family: "DM Sans", sans-serif;
+  font-weight: 500;
+  font-size: clamp(0.7rem, 2vw, 1.12rem);
+  /* color: rgba(255, 255, 255, 0.35); */
+  margin-top: 0.6rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.exp-section .experience-content .exp-about .exp-list {
+  font-family: "DM Sans", sans-serif;
+  font-weight: 500;
+  font-size: clamp(0.7rem, 2vw, 1.12rem);
+  color: rgba(255, 255, 255, 0.35);
+  margin-top: 0.6rem;
+}
+
+#experience .exp-about .exp-btn span {
+  background: linear-gradient(135deg, #6366f1, #8b5cf6, #6366f1);
+  background-size: 200% 200%;
+  border: none;
+  font-family: "DM Sans", sans-serif;
+}
+
+/* Contact */
+.contact-section .contact-head h2 {
+  font-family: "Syne", sans-serif;
+  align-items: center;
+  font-weight: 800;
+  font-size: clamp(1rem, 2.5vw, 3rem);
+  line-height: 1.01;
+  letter-spacing: -0.04em;
+  color: rgb(255, 255, 255);
+  margin: 0px;
+  translate: none;
+  rotate: none;
+  scale: none;
+  transform: translate(0px, 0px);
+  opacity: 1;
+}
+.contact-section .contact-head .contact-para {
+  font-family: "DM Sans", sans-serif;
+  font-weight: 500;
+  font-size: clamp(0.7rem, 2vw, 1.12rem);
+  color: rgba(255, 255, 255, 0.35);
+  margin-top: 0.6rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  translate: none;
+  rotate: none;
+  scale: none;
+  transform: translate(0px, 0px);
+  opacity: 1;
+}
+
+.contact-section .contact-head .contact-btn {
+  background: linear-gradient(135deg, rgb(99, 102, 241), rgb(139, 92, 246));
+  border-width: medium;
+  border-style: none;
+  border-color: currentcolor;
+  border-image: initial;
+  border-radius: 14px;
+  color: rgb(255, 255, 255);
+  font-family: "DM Sans", sans-serif;
+  font-weight: 700;
+  font-size: clamp(0.88rem, 1.8vw, 1rem);
+  padding: clamp(0.85rem, 2vw, 1.1rem);
+  box-shadow: rgba(99, 102, 241, 0.32) 0px 0px 28px;
+  transition: 0.22s;
+}
+
+.contact-section .contact-logo .logo {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  background: rgba(255, 255, 255, 0.04);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 100px;
+  padding: 0.58rem clamp(0.85rem, 2.5vw, 1.3rem);
+  color: rgba(255, 255, 255, 0.56);
+  /* font-family: "DM Sans", sans-serif; */
+  font-size: clamp(0.74rem, 1.7vw, 0.84rem);
+  font-weight: 600;
+  transition: 0.22s;
+}
+
+.contact-section .contact-form label {
+  font-family: "DM Sans", sans-serif;
+  /* padding-bottom: 1px; */
+  font-size: clamp(0.9rem, 2vw, 1.2rem);
+  color: rgb(255, 255, 255);
+  margin: 0px;
+}
+
+/* Footer */
+.footer-section .footer-btn {
+  background: none;
+  border-width: medium;
+  border-style: none;
+  border-color: currentcolor;
+  border-image: initial;
+  font-family: Syne, sans-serif;
+  font-weight: 800;
+  font-size: clamp(0.95rem, 2.5vw, 1.25rem);
+  color: rgb(255, 255, 255);
+}
+.footer-section p {
+  font-family: "DM Sans", sans-serif;
+  font-size: clamp(0.66rem, 1.5vw, 0.76rem);
+  color: rgba(255, 255, 255, 0.24);
+  margin: 0px;
+}
+.footer-section .footer-logo a {
+  font-family: "DM Sans", sans-serif;
+  font-size: clamp(0.7rem, 1.5vw, 1rem);
+  color: rgba(255, 255, 255, 0.28);
+  transition: color 0.22s;
+}
