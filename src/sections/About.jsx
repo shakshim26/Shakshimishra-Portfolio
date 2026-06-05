@@ -7,7 +7,7 @@ import tailwind from "../assets/icons/icons8-tailwind-css-48.png";
 import bootstrap from "../assets/icons/icons8-bootstrap-48.png";
 import sql from "../assets/icons/icons8-sql-48.png";
 import bi from "../assets/icons/icons8-power-bi-48.png";
-import profile from "../assets/Images/about-img.jpg";
+import profile from "../assets/Images/about-profile.png";
 const About = () => {
   return (
     <div
@@ -17,8 +17,9 @@ const About = () => {
       <div>
         <img
           src={profile}
-          alt=""
-          className="rounded-2xl shadow-lg border border-gray-200 
+          // width={500}
+          alt="Portfolio"
+          className="w-[35rem] max-w-full h-auto object-cover rounded-2xl shadow-lg border border-gray-200 
   hover:shadow-2xl hover:scale-105 
   hover:border-blue-400
   transition-all duration-300 ease-in-out"

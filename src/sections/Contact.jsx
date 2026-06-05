@@ -114,7 +114,8 @@ const Contact = () => {
             rel="noopener noreferrer"
             className=" logo"
           >
-            <img src={github} className="bg-white" width={35} /> GitHub
+            <img src={github} className="bg-white rounded-[10px]" width={35} />
+            GitHub
           </a>
         </div>
       </div>
